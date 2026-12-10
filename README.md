@@ -90,54 +90,8 @@ The H-plane tee therefore acts as an **adder**.
 
 ### Calculations
 
-**1. Power Division Difference (ΔP):**
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-10 at 1 17 48 PM" src="https://github.com/user-attachments/assets/215fc993-a3f4-4aae-89b9-1c4b4d8bae60" />
 
-$$
-\Delta P = |P_{\text{Port 1}} - P_{\text{Port 2}}|
-$$
-
-$$
-= |-3.2 - (-3.1)|
-$$
-
-$$
-= \mathbf{0.1\text{ dB}}
-$$
-
-This confirms nearly equal power division between the two collinear arms.
-
-**2. Coupling Factor:**
-
-For Port 1:
-
-$$
-C_1 = A_1 - A_2 = 38.2 - 35.0
-$$
-
-$$
-= \mathbf{3.2\text{ dB}}
-$$
-
-For Port 2:
-
-$$
-C_2 = A_1 - A_2 = 38.2 - 35.1
-$$
-
-$$
-= \mathbf{3.1\text{ dB}}
-$$
-
-**3. Experimental Scattering Matrix ([S]):**
-
-$$
-[S] =
-\begin{bmatrix}
-0.18 & 0.76 & 0.71 \\
-0.76 & 0.17 & 0.70 \\
-0.71 & 0.70 & 0.28
-\end{bmatrix}
-$$
 
 ---
 
