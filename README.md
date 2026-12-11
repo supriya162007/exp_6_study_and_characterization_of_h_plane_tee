@@ -90,7 +90,8 @@ The H-plane tee therefore acts as an **adder**.
 
 ### Calculations
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-10 at 1 17 48 PM" src="https://github.com/user-attachments/assets/215fc993-a3f4-4aae-89b9-1c4b4d8bae60" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/7031bcfe-1a54-40e9-bd92-3b3c35b48d62" />
+
 
 
 ---
